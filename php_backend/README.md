@@ -86,5 +86,3 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 - Uses SQLite (real database)
 - ACID compliant with transactions
 - Unique constraints and foreign keys
-
-C:\xampp\php\php.exe artisan serve --host=127.0.0.1 --port=8000
